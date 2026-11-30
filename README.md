@@ -67,7 +67,7 @@ I'm an Artificial Intelligence student and Junior Data Analyst passionate about 
 
 </div>
 
-## ## 🚀 Featured Projects
+## 🚀 Featured Projects
 
 ### 🦺 VisionForge AI — PPE Detection System
 
