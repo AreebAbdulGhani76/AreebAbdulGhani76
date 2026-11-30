@@ -72,7 +72,7 @@ I'm an Artificial Intelligence student and Junior Data Analyst passionate about 
 ### 🦺 VisionForge AI — PPE Detection System
 
 <p align="center">
-  <img src="assets/visionforge-banner.webp" width="100%" alt="VisionForge AI"/>
+  <img src="assets/visionforge-banner.webp.png" width="100%" alt="VisionForge AI"/>
 </p>
 
 **Real-Time Computer Vision Pipeline**
