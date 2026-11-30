@@ -67,13 +67,17 @@ I'm an Artificial Intelligence student and Junior Data Analyst passionate about 
 
 </div>
 
-## 🚀 Featured Projects
+## ## 🚀 Featured Projects
 
 ### 🦺 VisionForge AI — PPE Detection System
 
+<p align="center">
+  <img src="assets/visionforge-banner.webp" width="100%" alt="VisionForge AI"/>
+</p>
+
 **Real-Time Computer Vision Pipeline**
 
-AI-powered workplace safety equipment detection using YOLOv11, PyTorch, and OpenCV.
+AI-powered workplace safety equipment detection using **YOLOv11, PyTorch, and OpenCV**.
 
 **Key Features**
 - Real-time video analysis
@@ -92,9 +96,13 @@ AI-powered workplace safety equipment detection using YOLOv11, PyTorch, and Open
 
 ### 😊 Facial Emotion Detection
 
+<p align="center">
+  <img src="assets/facial-emotion-banner.webp" width="100%" alt="Facial Emotion Detection"/>
+</p>
+
 **Real-Time Emotion Recognition**
 
-Classifies seven facial emotions from webcam input, comparing a custom CNN with MobileNetV2 using FER-2013.
+Classifies seven facial emotions from webcam input, comparing a custom CNN with **MobileNetV2** using the **FER-2013** dataset.
 
 **Key Features**
 - Webcam-based inference
@@ -113,12 +121,15 @@ Classifies seven facial emotions from webcam input, comparing a custom CNN with 
 
 ### 🧑‍💼 TalentPulse AI — HR Portal
 
-AI-Powered Recruitment & Talent Intelligence Platform
+<p align="center">
+  <img src="assets/talentpulse-ai-banner.webp" width="100%" alt="TalentPulse AI"/>
+</p>
+
+**AI-Powered Recruitment & Talent Intelligence Platform**
 
 An intelligent recruitment platform that streamlines hiring through AI-powered resume screening, candidate matching, automated assessments, and multi-agent recruitment workflows.
 
 **Key Features**
-
 - AI-powered resume screening and candidate ranking
 - Intelligent candidate-job matching
 - Automated technical assessments
@@ -126,7 +137,7 @@ An intelligent recruitment platform that streamlines hiring through AI-powered r
 - Multi-agent AI recruitment workflows
 - Human-in-the-loop hiring decisions
 
-**Tech Stack:** Next.js React TypeScript Tailwind CSS shadcn/ui AI Agents
+**Tech Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS` `shadcn/ui` `AI Agents`
 
 <p align="center">
   <a href="https://github.com/AreebAbdulGhani76/HR_Portal">
