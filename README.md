@@ -97,7 +97,7 @@ AI-powered workplace safety equipment detection using **YOLOv11, PyTorch, and Op
 ### 😊 Facial Emotion Detection
 
 <p align="center">
-  <img src="assets/facial-emotion-banner.webp" width="100%" alt="Facial Emotion Detection"/>
+  <img src="assets/facial-emotion-banner.webp.png" width="100%" alt="Facial Emotion Detection"/>
 </p>
 
 **Real-Time Emotion Recognition**
@@ -122,7 +122,7 @@ Classifies seven facial emotions from webcam input, comparing a custom CNN with 
 ### 🧑‍💼 TalentPulse AI — HR Portal
 
 <p align="center">
-  <img src="assets/talentpulse-ai-banner.webp" width="100%" alt="TalentPulse AI"/>
+  <img src="assets/talentpulse-ai-banner.webp.png" width="100%" alt="TalentPulse AI"/>
 </p>
 
 **AI-Powered Recruitment & Talent Intelligence Platform**
