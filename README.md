@@ -34,7 +34,6 @@ I'm an Artificial Intelligence student and Junior Data Analyst passionate about 
 - 🧠 Exploring production ML pipelines, API deployment, model tracking, and automation.
 - 🚀 Continuously learning through hands-on projects and practical AI applications.
 
----
 
 ## 🛠️ Technical Skills
 
@@ -67,7 +66,6 @@ I'm an Artificial Intelligence student and Junior Data Analyst passionate about 
 
 
 </div>
----
 
 ## 🚀 Featured Projects
 
