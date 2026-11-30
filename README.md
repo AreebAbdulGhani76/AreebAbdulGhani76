@@ -42,30 +42,31 @@ I'm an Artificial Intelligence student and Junior Data Analyst passionate about 
 
 <h3>Programming & Data Analysis</h3>
 
-<img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,mysql,mongodb,postgresql" alt="Programming languages and databases"/>
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+
+
+
+
+
 
 <h3>AI, Machine Learning & Computer Vision</h3>
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" alt="AI and ML technologies"/>
 
-![YOLOv11](https://img.shields.io/badge/YOLOv11-111111?style=for-the-badge)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+
+
+
 
 <h3>Deployment & Development</h3>
 
-<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,githubactions" alt="Development tools"/>
+<img src="https://skillicons.dev/icons?i=fastapi,docker,git,github,githubactions,postman" alt="Development tools"/>
 
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
+
+
 
 </div>
-
 ---
 
 ## 🚀 Featured Projects
