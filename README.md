@@ -88,12 +88,6 @@ AI-powered workplace safety equipment detection using YOLOv11, PyTorch, and Open
   </a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/AreebAbdulGhani76/VisionForge-AI">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AreebAbdulGhani76&repo=VisionForge-AI&theme=radical&hide_border=true" width="420" alt="VisionForge AI repository card"/>
-  </a>
-</p>
-
 ---
 
 ### 😊 Facial Emotion Detection
@@ -112,12 +106,6 @@ Classifies seven facial emotions from webcam input, comparing a custom CNN with 
 <p align="center">
   <a href="https://github.com/AreebAbdulGhani76/Facial-Emotion-Detection">
     <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View Facial Emotion Detection repository"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AreebAbdulGhani76/Facial-Emotion-Detection">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AreebAbdulGhani76&repo=Facial-Emotion-Detection&theme=radical&hide_border=true" width="420" alt="Facial Emotion Detection repository card"/>
   </a>
 </p>
 
@@ -143,12 +131,6 @@ An intelligent recruitment platform that streamlines hiring through AI-powered r
 <p align="center">
   <a href="https://github.com/AreebAbdulGhani76/HR_Portal">
     <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View TalentPulse AI repository"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/AreebAbdulGhani76/HR_Portal">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AreebAbdulGhani76&repo=HR_Portal&theme=radical&hide_border=true" width="420" alt="TalentPulse AI repository card"/>
   </a>
 </p>
 
