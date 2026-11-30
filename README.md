@@ -123,30 +123,37 @@ Classifies seven facial emotions from webcam input, comparing a custom CNN with 
 
 ---
 
-### 📊 Telco ChurnIQ
+### 🧑‍💼 TalentPulse AI — HR Portal
 
-**End-to-End Production ML Pipeline**
+AI-Powered Recruitment & Talent Intelligence Platform
 
-Customer churn prediction with leak-free feature engineering, a reported 85.0% ROC-AUC, a FastAPI inference service, and monitoring.
+An intelligent recruitment platform that streamlines hiring through AI-powered resume screening, candidate matching, automated assessments, and multi-agent recruitment workflows.
 
-**Key Features**
-- ML model training and evaluation
-- FastAPI prediction endpoint
-- MLflow experiment tracking
-- Docker and GitHub Actions
-- Prometheus monitoring
+Key Features
 
-**Tech Stack:** `Python` `Scikit-learn` `XGBoost` `MLflow` `FastAPI` `Docker` `GitHub Actions` `Prometheus`
+AI-powered resume screening and candidate ranking
+
+Intelligent candidate-job matching
+
+Automated technical assessments
+
+PII anonymization and bias-aware screening
+
+Multi-agent AI recruitment workflows
+
+Human-in-the-loop hiring decisions
+
+Tech Stack: Next.js React TypeScript Tailwind CSS shadcn/ui AI Agents
 
 <p align="center">
-  <a href="https://github.com/AreebAbdulGhani76/ChurnIQ">
-    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View ChurnIQ repository"/>
+  <a href="https://github.com/AreebAbdulGhani76/HR_Portal">
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View TalentPulse AI repository"/>
   </a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/AreebAbdulGhani76/ChurnIQ">
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AreebAbdulGhani76&repo=ChurnIQ&theme=radical&hide_border=true" width="420" alt="ChurnIQ repository card"/>
+  <a href="https://github.com/AreebAbdulGhani76/HR_Portal">
+    <img src="https://github-stats-extended.vercel.app/api/pin/?username=AreebAbdulGhani76&repo=HR_Portal&theme=radical&hide_border=true" width="420" alt="TalentPulse AI repository card"/>
   </a>
 </p>
 
