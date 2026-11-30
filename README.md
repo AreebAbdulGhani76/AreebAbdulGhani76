@@ -129,21 +129,16 @@ AI-Powered Recruitment & Talent Intelligence Platform
 
 An intelligent recruitment platform that streamlines hiring through AI-powered resume screening, candidate matching, automated assessments, and multi-agent recruitment workflows.
 
-Key Features
+**Key Features**
 
-AI-powered resume screening and candidate ranking
+- AI-powered resume screening and candidate ranking
+- Intelligent candidate-job matching
+- Automated technical assessments
+- PII anonymization and bias-aware screening
+- Multi-agent AI recruitment workflows
+- Human-in-the-loop hiring decisions
 
-Intelligent candidate-job matching
-
-Automated technical assessments
-
-PII anonymization and bias-aware screening
-
-Multi-agent AI recruitment workflows
-
-Human-in-the-loop hiring decisions
-
-Tech Stack: Next.js React TypeScript Tailwind CSS shadcn/ui AI Agents
+**Tech Stack:** Next.js React TypeScript Tailwind CSS shadcn/ui AI Agents
 
 <p align="center">
   <a href="https://github.com/AreebAbdulGhani76/HR_Portal">
