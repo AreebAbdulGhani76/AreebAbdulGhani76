@@ -22,18 +22,20 @@
 </div>
 
 
-### About Me
+### <img src="https://api.iconify.design/lucide/terminal.svg?color=%2358a6ff" width="18" height="18" align="absmiddle" /> About Me
 
-**AI Engineer & Junior Data Analyst** building autonomous **AI Agents**, **workflow automations**, and **data-driven systems** with **Python**, **LangChain**, **LangGraph**, **FastAPI**, **n8n**, and **Make.com**.
+AI Engineer and Junior Data Analyst building AI agent workflows, backend APIs, and reporting pipelines. Currently focused on multi-step agent systems and workflow automation.
 
-- **Current Focus:** Architecting multi-step AI agent workflows, LLM-powered automations, and scalable backend APIs.
-- **Experience — Ex-Data Analyst Intern @ Nodebook Private Limited:**
-  - Cleaned and standardized **10+ raw datasets** using SQL and Excel, improving reporting data accuracy by **~30%**.
-  - Built **5+ interactive Power BI dashboards** tracking **15+ KPIs** for stakeholder decision-making.
-  - Performed exploratory data analysis (Python/Pandas, Matplotlib, Excel) across **50,000+ records** and competitor benchmarking across **8+ market players**.
-- **AI & Computer Vision:** Built **SafeSight AI** (real-time PPE compliance & safety monitoring with YOLO11s, ByteTrack, FastAPI, PostgreSQL, Next.js) and **VisionForge AI**.
-- **Education:** B.S. in Artificial Intelligence — **Dawood University of Engineering & Technology**.
-- **Availability:** Open to **Junior AI / Data Analyst roles**, **Remote Freelance**, and **AI Automation projects**.
+**Experience — Data Analyst Intern, Nodebook Private Limited**
+- Cleaned and standardized 10+ raw datasets in SQL and Excel, improving reporting accuracy by ~30%
+- Built 5+ Power BI dashboards tracking 15+ operational KPIs for stakeholder reviews
+- Analyzed 50,000+ records in Python (Pandas, Matplotlib) and Excel, and benchmarked 8+ market competitors
+
+**Core Stack**
+Python · LangChain · LangGraph · FastAPI · n8n · Make.com · SQL · Power BI
+
+**Education & Availability**
+B.S. in Artificial Intelligence, Dawood University of Engineering & Technology. Open to junior AI/Data roles, remote freelance, and automation projects.
 
 
 ## 🛠️ Technical Skills
