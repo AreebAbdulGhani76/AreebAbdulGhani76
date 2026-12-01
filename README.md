@@ -72,26 +72,29 @@ B.S. in Artificial Intelligence, Dawood University of Engineering & Technology. 
 
 ## 🚀 Featured Projects
 
-### 🦺 VisionForge AI — PPE Detection System
+### 🧑‍💼 TalentPulse AI — HR Portal
 
 <p align="center">
-  <img src="assets/visionforge-banner.webp.png" width="100%" alt="VisionForge AI"/>
+  <img src="assets/talentpulse-ai-banner.webp.png" width="100%" alt="TalentPulse AI"/>
 </p>
 
-**Real-Time Computer Vision Pipeline**
+**AI-Powered Recruitment & Talent Intelligence Platform**
 
-AI-powered workplace safety equipment detection using **YOLOv11, PyTorch, and OpenCV**.
+An intelligent recruitment platform that streamlines hiring through AI-powered resume screening, candidate matching, automated assessments, and multi-agent recruitment workflows.
 
 **Key Features**
-- Real-time video analysis
-- Person and PPE detection
-- Safety compliance monitoring
+- AI-powered resume screening and candidate ranking
+- Intelligent candidate-job matching
+- Automated technical assessments
+- PII anonymization and bias-aware screening
+- Multi-agent AI recruitment workflows
+- Human-in-the-loop hiring decisions
 
-**Tech Stack:** `Python` `YOLOv11` `PyTorch` `OpenCV`
+**Tech Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS` `shadcn/ui` `AI Agents`
 
 <p align="center">
-  <a href="https://github.com/AreebAbdulGhani76/VisionForge-AI">
-    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View VisionForge AI repository"/>
+  <a href="https://github.com/AreebAbdulGhani76/HR_Portal">
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View TalentPulse AI repository"/>
   </a>
 </p>
 
@@ -122,33 +125,28 @@ Classifies seven facial emotions from webcam input, comparing a custom CNN with 
 
 ---
 
-### 🧑‍💼 TalentPulse AI — HR Portal
+### 🦺 VisionForge AI — PPE Detection System
 
 <p align="center">
-  <img src="assets/talentpulse-ai-banner.webp.png" width="100%" alt="TalentPulse AI"/>
+  <img src="assets/visionforge-banner.webp.png" width="100%" alt="VisionForge AI"/>
 </p>
 
-**AI-Powered Recruitment & Talent Intelligence Platform**
+**Real-Time Computer Vision Pipeline**
 
-An intelligent recruitment platform that streamlines hiring through AI-powered resume screening, candidate matching, automated assessments, and multi-agent recruitment workflows.
+AI-powered workplace safety equipment detection using **YOLOv11, PyTorch, and OpenCV**.
 
 **Key Features**
-- AI-powered resume screening and candidate ranking
-- Intelligent candidate-job matching
-- Automated technical assessments
-- PII anonymization and bias-aware screening
-- Multi-agent AI recruitment workflows
-- Human-in-the-loop hiring decisions
+- Real-time video analysis
+- Person and PPE detection
+- Safety compliance monitoring
 
-**Tech Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS` `shadcn/ui` `AI Agents`
+**Tech Stack:** `Python` `YOLOv11` `PyTorch` `OpenCV`
 
 <p align="center">
-  <a href="https://github.com/AreebAbdulGhani76/HR_Portal">
-    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View TalentPulse AI repository"/>
+  <a href="https://github.com/AreebAbdulGhani76/VisionForge-AI">
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View VisionForge AI repository"/>
   </a>
 </p>
-
----
 
 ## 📈 GitHub Statistics
 
