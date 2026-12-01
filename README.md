@@ -22,17 +22,18 @@
 </div>
 
 
-## 👨‍💻 About Me
+### About Me
 
-I'm an Artificial Intelligence student and Junior Data Analyst passionate about transforming data into actionable insights and building intelligent, real-world applications.
+**AI Engineer & Junior Data Analyst** building autonomous **AI Agents**, **workflow automations**, and **data-driven systems** with **Python**, **LangChain**, **LangGraph**, **FastAPI**, **n8n**, and **Make.com**.
 
-- 🎓 Pursuing a BS in Artificial Intelligence at Dawood University of Engineering & Technology.
-- 💼 Junior Data Analyst at Nodebook Private Limited.
-- 📊 Interested in Data Analytics, Exploratory Data Analysis, and data-driven decision-making.
-- 🤖 Building practical projects in Machine Learning, Deep Learning, and Computer Vision.
-- 🦺 Developing VisionForge AI, an AI-powered workplace safety monitoring system.
-- 🧠 Exploring production ML pipelines, API deployment, model tracking, and automation.
-- 🚀 Continuously learning through hands-on projects and practical AI applications.
+- **Current Focus:** Architecting multi-step AI agent workflows, LLM-powered automations, and scalable backend APIs.
+- **Experience — Ex-Data Analyst Intern @ Nodebook Private Limited:**
+  - Cleaned and standardized **10+ raw datasets** using SQL and Excel, improving reporting data accuracy by **~30%**.
+  - Built **5+ interactive Power BI dashboards** tracking **15+ KPIs** for stakeholder decision-making.
+  - Performed exploratory data analysis (Python/Pandas, Matplotlib, Excel) across **50,000+ records** and competitor benchmarking across **8+ market players**.
+- **AI & Computer Vision:** Built **SafeSight AI** (real-time PPE compliance & safety monitoring with YOLO11s, ByteTrack, FastAPI, PostgreSQL, Next.js) and **VisionForge AI**.
+- **Education:** B.S. in Artificial Intelligence — **Dawood University of Engineering & Technology**.
+- **Availability:** Open to **Junior AI / Data Analyst roles**, **Remote Freelance**, and **AI Automation projects**.
 
 
 ## 🛠️ Technical Skills
