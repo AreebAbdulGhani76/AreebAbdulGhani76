@@ -100,6 +100,31 @@ An intelligent recruitment platform that streamlines hiring through AI-powered r
 
 ---
 
+### 🦺 VisionForge AI — PPE Detection System
+
+<p align="center">
+  <img src="assets/visionforge-banner.webp.png" width="100%" alt="VisionForge AI"/>
+</p>
+
+**Real-Time Computer Vision Pipeline**
+
+AI-powered workplace safety equipment detection using **YOLOv11, PyTorch, and OpenCV**.
+
+**Key Features**
+- Real-time video analysis
+- Person and PPE detection
+- Safety compliance monitoring
+
+**Tech Stack:** `Python` `YOLOv11` `PyTorch` `OpenCV`
+
+<p align="center">
+  <a href="https://github.com/AreebAbdulGhani76/VisionForge-AI">
+    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View VisionForge AI repository"/>
+  </a>
+</p>
+
+---
+
 ### 😊 Facial Emotion Detection
 
 <p align="center">
@@ -124,29 +149,6 @@ Classifies seven facial emotions from webcam input, comparing a custom CNN with 
 </p>
 
 ---
-
-### 🦺 VisionForge AI — PPE Detection System
-
-<p align="center">
-  <img src="assets/visionforge-banner.webp.png" width="100%" alt="VisionForge AI"/>
-</p>
-
-**Real-Time Computer Vision Pipeline**
-
-AI-powered workplace safety equipment detection using **YOLOv11, PyTorch, and OpenCV**.
-
-**Key Features**
-- Real-time video analysis
-- Person and PPE detection
-- Safety compliance monitoring
-
-**Tech Stack:** `Python` `YOLOv11` `PyTorch` `OpenCV`
-
-<p align="center">
-  <a href="https://github.com/AreebAbdulGhani76/VisionForge-AI">
-    <img src="https://img.shields.io/badge/VIEW_REPOSITORY-C75B7A?style=for-the-badge&logo=github&logoColor=white" alt="View VisionForge AI repository"/>
-  </a>
-</p>
 
 ## 📈 GitHub Statistics
 
